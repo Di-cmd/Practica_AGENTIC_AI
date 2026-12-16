@@ -10,3 +10,7 @@ def funcion1(altura,peso,sexo):
 
 funcion1(180,80,"M")
 
+
+# esto es ahcer un if 
+# y tambien hacer un for 
+
